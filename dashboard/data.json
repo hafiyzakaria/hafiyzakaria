@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T06:00:51+08:00",
+  "generatedAt": "2026-12-17T06:00:48+08:00",
   "dailyStart": "2026-12-03",
   "openingBalanceThrough": "2026-12-02",
   "accountTag": "99c162f57189ba66f8baedb6c9d9a2ed",
@@ -20,8 +20,8 @@
         "through": "2026-12-02"
       },
       "total": 214,
-      "yesterday": 4,
-      "last7": 8,
+      "yesterday": 0,
+      "last7": 6,
       "last30": 70,
       "views": {
         "openingBalance": {
@@ -30,8 +30,8 @@
           "through": "2026-12-02"
         },
         "total": 238,
-        "yesterday": 4,
-        "last7": 15,
+        "yesterday": 0,
+        "last7": 6,
         "last30": 88
       }
     },
@@ -44,20 +44,20 @@
         "start": "2026-09-03",
         "through": "2026-12-02"
       },
-      "total": 3503,
-      "yesterday": 0,
-      "last7": 94,
-      "last30": 996,
+      "total": 3532,
+      "yesterday": 29,
+      "last7": 93,
+      "last30": 935,
       "views": {
         "openingBalance": {
           "value": 4580,
           "start": "2026-09-03",
           "through": "2026-12-02"
         },
-        "total": 4923,
-        "yesterday": 0,
-        "last7": 104,
-        "last30": 1553
+        "total": 4955,
+        "yesterday": 32,
+        "last7": 99,
+        "last30": 1485
       }
     },
     {
@@ -71,8 +71,8 @@
       },
       "total": 471,
       "yesterday": 0,
-      "last7": 36,
-      "last30": 168,
+      "last7": 31,
+      "last30": 148,
       "views": {
         "openingBalance": {
           "value": 470,
@@ -81,8 +81,8 @@
         },
         "total": 528,
         "yesterday": 0,
-        "last7": 41,
-        "last30": 198
+        "last7": 34,
+        "last30": 178
       }
     },
     {
@@ -95,8 +95,8 @@
         "through": "2026-12-02"
       },
       "total": 814,
-      "yesterday": 8,
-      "last7": 18,
+      "yesterday": 0,
+      "last7": 16,
       "last30": 163,
       "views": {
         "openingBalance": {
@@ -105,8 +105,8 @@
           "through": "2026-12-02"
         },
         "total": 873,
-        "yesterday": 9,
-        "last7": 29,
+        "yesterday": 0,
+        "last7": 27,
         "last30": 223
       }
     }
@@ -371,6 +371,12 @@
       "views": 9
     },
     {
+      "site": "ai.sarawak.news",
+      "date": "2026-12-16",
+      "visits": 0,
+      "views": 0
+    },
+    {
       "site": "hafiy.my",
       "date": "2026-11-03",
       "visits": 0,
@@ -627,6 +633,12 @@
       "date": "2026-12-15",
       "visits": 4,
       "views": 4
+    },
+    {
+      "site": "hafiy.my",
+      "date": "2026-12-16",
+      "visits": 0,
+      "views": 0
     },
     {
       "site": "pcds2030.com",
@@ -887,6 +899,12 @@
       "views": 0
     },
     {
+      "site": "pcds2030.com",
+      "date": "2026-12-16",
+      "visits": 29,
+      "views": 32
+    },
+    {
       "site": "sde2030.com",
       "date": "2026-11-03",
       "visits": 0,
@@ -1141,6 +1159,12 @@
     {
       "site": "sde2030.com",
       "date": "2026-12-15",
+      "visits": 0,
+      "views": 0
+    },
+    {
+      "site": "sde2030.com",
+      "date": "2026-12-16",
       "visits": 0,
       "views": 0
     }
